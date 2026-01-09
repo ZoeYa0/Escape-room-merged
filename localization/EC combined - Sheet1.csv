@@ -1,0 +1,66 @@
+key,nl,en
+HINTS_1.1,"G=6,674e-11 \n m aarde = 5,972e34 kg","G=6,674e-11 \n m earth = 5,972e34 kg"
+HINTS_1.2,"M = 1,9884e30 kg","M = 1,9884e30 kg"
+HINTS_1.3,Antwoord is zon,Answer is sun
+HINTS_2.1,"Aha, toch te ingewikkeld? Jullie moeten eerst het volume van de lucht berekenen die op de sensor drukt (h × b × l), voor het geval jullie de formule even kwijt waren. Vervolgens gebruiken jullie de dichtheid en het gevonden volume om de massa van de lucht te bepalen. Als laatste vullen jullie die massa in de functieformule in om de y-waarde te vinden — dat is de spanning. ","Ah, still too complicated? You first need to calculate the volume of the air pressing on the sensor (h × w × l), in case you forgot the formula. Then you use the density and the calculated volume to determine the mass of the air. Finally, you substitute that mass into the function formula to find the y-value — that is the voltage."
+HINTS_2.2,2.4V,2.4V
+HINTS_2.3,"De vier draadjes moeten de drukshakelaar, En-poort, comparator en zoemer verbinden. Hoe? Zoek maar zelf uit. ","The four wires must connect the pressure switch, AND gate, comparator, and buzzer. How? Figure it out yourselves."
+HINTS_2.4,uitwerking:,solution:
+HINTS_3.1,=betekent neuraliseren. - betekent niet en +- betekent gedeeltelijk. Controleer ook het raam.,means neuralize. - means not and +- means partially. Also check the window.
+HINTS_3.2,welke antivirus neutraliseert maar 1 virus? ZPHN staat voor de orde van de virussen.,which antivirus only neutralizes 1 virus? ZPHN stands for the order of the viruses.
+HINTS_3.3,Antwoord is Helix A (bruin),Answer is Helix A (brown)
+HINTS_4.1,remember de eerste letter/cijfer is geldig. bij 4 moet je dat opsplitsen.,"Remember, the first letter/number is valid. If you have 4, you'll need to split it up."
+HINTS_4.2,concentratie = c,concentration = c
+HINTS_4.3,hypotenuse = h,hypotenuse = h
+HINTS_4.4,antwoord is 3 of -2,answer is 3 or -2
+HINTS_4.5,"Moeilijk? De dieren staan namelijk voor temperatuur. Als jullie de opdracht goed lezen, wordt het duidelijk waarom we het hier over temperatuur hebben. Denk er eerst aan dat je de gegevens voor waterstof naar een andere eenheid moet omzetten.","Difficult? The animals represent temperature. If you read the assignment carefully, it will become clear why we're talking about temperature here. First, remember that you need to convert the data for hydrogen to another unit."
+HINTS_5.1,Je moet goed kijken naar de temperaturen en de eigenschappen van de genoemde eiwitten.,You need to carefully look at the temperatures and the properties of the mentioned proteins.
+HINTS_5.2,"Antwoord van een actief eiwit: B, want wordt beschermd bij extreme hitte en bij vriespunten. Dus eerste deel code is 37.","Answer for an active protein: B, because it is protected at extreme heat and at freezing points. So the first part of the code is 37."
+HINTS_5.3,377459,377459
+HINTS_5.4,Veel stress is een belangrijk detail. Ook hier moet je goed kijken naar de gekregen informatie over de chemische en biologische analyse en dit dan goed zien te koppelen aan de juiste vingerafdrukken.,"A lot of stress is an important detail. Here too, you must carefully examine the given information from the chemical and biological analysis and correctly link it to the right fingerprints."
+HINTS_5.5,Afdruk C bevat veel stresszweet,Fingerprint C contains a lot of stress sweat
+HINTS_5.6,index is dus 03 en soms extra detail 12 dus de code is 0312,"So the index is 03 and sometimes an extra detail 12, so the code is 0312"
+INSTRUCTION_1,"Dit raadsel gaat over een kracht in de ruimte tussen verschillende hemellichamen. Kunnen jullie bepalen over welk hemellichaam het gaat?\n\nFgrav = 3,52 * 10^22 N\nG = constante(zelf opzoeken)\nMaarde = (zelf opzoeken)\nr = 1,496 * 10^11\nm = onbekende\n\nHulpmiddelen:\nBinas tabel 31 + 32C + 7A",This riddle is about a force in space between different celestial bodies. Can you determine which celestial body it is?\n\nFgrav = 3.52 * 10^22 N\nG = constant(look it up yourself)\nMaarde = (look it up yourself)\nr = 1.496 * 10^11\nm = unknown
+INSTRUCTION_2,De professor drinkt geen dranken met een pH-waarde lager dan 7 vanwege haar zwakke tand. Kunt u achterhalen welke drank ze dronk voordat ze verdween?,The professor doesn't drink anything with a ph below 7 because of her weak tooth. Can you determine which drink she was drinking before she disappeared?
+INSTRUCTION_3.0,Ontdek welk antivirus de professor aan het ontwikkelen was om de deur te openen!,figure out the antivirus the professor was making to unlock the door!
+INSTRUCTION_3.1,"Logboek\n 15.11 \n\nVandaag heb ik mijn antivirus getest op vier virussen, en het werkt! Ik heb hieronder een paar regels geschreven om me te helpen onthouden welk virus het is.","Logbook\n 15.11 \n\nToday I tested my antivirus for four viruses, and it works! I've written a few lines below to help me remember which virus it is."
+INSTRUCTION_3.2," REGELS\n\n1. Het echte antivirus is het enige middel dat precies één virus volledig neutraliseert.\n\n2. Antivirussen die geen virussen neutraliseren, worden ook geëlimineerd.\n\n3. Gedeeltelijke effecten tellen niet mee als neutralisatie.",RULES\n\n1. A true antivirus is the only agent that completely neutralizes exactly one virus.\n\n2. Antiviruses that do not neutralize any viruses are also eliminated.\n\n3. Partial effects do not count as neutralization.
+INSTRUCTION_4,Voorzie de computer van stroom door gebruik te maken van de spullen in de kamer.,Power the computer by utilizing the items in the room.
+INSTRUCTION_5.1,Eerste letter van een woord dat kan beschrijven hoeveelheid stof per volume ,First letter of a word that can describe amount of substance per volume
+INSTRUCTION_5.2,"Als ik de langste ben van mijn vrienden en wij samen een rechthoekige driehoek vormen, wat is mijn naam?","If I am the tallest of my friends and together we form a right triangle, what is my name?"
+INSTRUCTION_5.3.1,"Instructie: Een verticale asymptoot is een bijzonder en een beetje tragisch verschijnsel: een lijn die de functie steeds nadert, maar nooit kan raken. Bij het vinden van deze lijn gebruik de nummer gelijk zijn aan nul en de teller niet.","Note: A vertical asymptote is a peculiar and somewhat tragic phenomenon: a line that always approaches the function, but can never touch it. When finding this line, use denominator equal to zero and the numerator is not 0."
+INSTRUCTION_5.3.2,Wat is de verticale asymptoot van f(x)= (4x²−1)/(x²−x−6)? \n \n PS: Ik heb een klein hondje thuis; een grote hond vind ik te gevaarlijk. Voer de absolute waarde van het antwoord in.,What is the vertical asymptote of f(x)= (4x²−1)/(x²−x−6)? \n \n PS: I have a small dog at home; a big dog is too dangerous for me. Enter absolute value of answer.
+INSTRUCTION_5.4.1,"Donkerpaarse lijn is een hond\nPaarse is een pinguin\nGroene is een cameel\nOranje is een beer\nMolaire gasvolume Vm = 24,465 L/mol\n\nGebruik de grafiek als hulpmiddel. Klik te vergroten. Voer cijfers van antwoord apart in.",The dark purple line is a dog. \nThe purple line is a penguin.\n The green line is a camel. \nThe orange line is a bear. \n The molar volume of gas Vm = 24.465 L/mol. Use the graph as a guide. Click to enlarge. Enter the digits of your answer separately.
+INSTRUCTION_5.4.2,"Als je twee stoffen met elkaar mengt, duurt het even voordat ze met elkaar reageren. Hoeveel centiseconden duurt de reactie tussen magnesium en zoutzuur om 3.3 mg waterstof te vormen als de reactie onder [b]zeer hoge temperatuur[/b] plaatsvindt?","When you mix two substances, it takes time for them to react. How many centiseconds does the reaction between magnesium and hydrochloric acid take to form 3.3 mg of hydrogen if the reaction takes place at a [b]very high temperature[/b]?"
+ANSWER_1,zon,sun
+UI_THANKS,Bedankt voor het spelen!,Thanks for playing!
+UI_YOURSCORE,Jouw scores:,Your scores:
+UI_SCORE,Tijd: {time} | Fouten: {wrong} | Hints: {hints},Time: {time} | Wrong: {wrong} | Hints: {hints}
+UI_TOT_SCORE,Totale statistieken:\n\nTotale tijd: %d \nTotaal aantal verkeerde pogingen: %d \nTotaal aantal hints: %d,Total statistics:\n\nTotal time: %d\nTotal number of incorrect attempts:%d\nTotal number of hints: %d
+,,
+1_curtains_can't_open,[i]trekt gordijnen[/i] Het beweegt niet.,[i]pulls curtains[/i] It won't budge.
+1_curtains_stuck,De hendel zit vast. Deze gordijnen gaan niet verder open. We zullen de ruimte op een andere manier moeten verlichten.,The crank is stuck. These curtains won't open further. We'll have to light up the room in another way.
+dialogue/1_finished.dialogue_1,De kamer is verlicht!,The room is lit up!
+dialogue/1_finished.dialogue_2,Nu kunnen we naar de volgende kamer.,Now we can go to the next room.
+dialogue/1_intro.dialogue_1,Dit is de plek waar professor Kamilla voor het laatst is gezien.,This is where professor Kamilla was last seen.
+dialogue/1_intro.dialogue_2,Laten we eens kijken wat we hier kunnen vinden.,let's see what we can find here.
+dialogue/1_intro.dialogue_3,"Het is hier best donker, we moeten eerst de kamer verlichten.","It's quite dark though, we should light up the room first."
+dialogue/3_intro.dialogue_1,"Kamilla werkte aan een antivirus voor een of ander virus voordat ze verdwijnde. Hoewel ik niet zeker weet welk antivirus ze had gemaakt, heb ik het gevoel dat het iets met haar ontvoering te maken heeft...","Kamilla was working on antivirus for some kind of virus before she disappeared. Although I'm not sure which antivirus she created, I have a feeling it must have something to do with her kidnapping..."
+dialogue/3_microscope.dialogue_1,Ik zie Pandora AV in de microscoop.,I see pandora AV in the microscope.
+dialogue/3_virus_pressed.dialogue_1,[i]*Je hebt {{Events.virus}} aan het antivirus toegevoegd.*[i],[i]*You added {{Events.virus}} to the antivirus.*[i]
+dialogue/3_virus_pressed.dialogue_2,Je zag dat nexa_3 niet geneutraliseerd werd.,You observed that nexa_3 was not neutralized.
+dialogue/3_virus_pressed.dialogue_3,Je zag dat zytphera gedeeltelijk geneutraliseerd werd.,You observed zytphera was partially neutralized.
+dialogue/3_virus_pressed.dialogue_4,Je zag dat pandora_x geneutraliseerd werd.,You observed that pandora_x was neutralized.
+dialogue/3_virus_pressed.dialogue_5,Je zag dat Helixona niet geneutraliseerd werd.,You observed that Helixona was not neutralized.
+dialogue/3_wrong_virus.dialogue_1,Dit lijkt niet het juiste virus te zijn.,This doesn't seem to be the correct virus.
+dialogue/3_correct_virus.dialogue_1,Dus Kamilla werkte aan het antivirus HelixA. We komen dichter bij de waarheid...,So Kamilla was working on the antiVirus HelixA. We're closer to the truth...
+dialogue/5_intro.dialogue_1,"We zijn zo dichtbij... Ik heb het gevoel dat we, zodra we haar computer kraken, het antwoord eindelijk zullen weten!",We're so close... I have a feeling that once we crack her computer we will know the answer once and for all!
+dialogue/4.1,Jullie hebben nu de duistere organisatie: ''De Bloedtak'' gelokaliseerd.,You have now located the dark organization “The Blood Branch.”
+dialogue/4.2,Jullie weten dat professor Kamilla Anderson ook binnen in dit gebouw zit. Maar hoe kunnen jullie onopgemerkt de professor bevrijden zonder dat De Bloedtak jullie vindt?,"You know that Professor Kamilla Anderson is also inside this building. But how can you free her unnoticed without The Blood Branch finding you? With a certain gas called Aetherol, you have made the The Blood Branch falls asleep for a while."
+dialogue/4.3,De gasten van De Bloedtak liggen nu nog te slapen in hun kamer...,The guys from the Blood Branch are still sleeping in their room...
+dialogue/4.4,Maar niemand weet hoe lang het slaapmiddel blijft werken. Dus jullie moeten meteen een alarm in elkaar zetten zodat we het merken als iemand begint te bewegen.,But nobody knows how long the sedative will keep working. So you must immediately set up an alarm so we notice when someone starts moving.
+dialogue/4.5,Schiet op - voordat ze wakker worden.,Hurry — before they wake up.
+dialogue/5.1_start_1,Je hebt de plek gevonden waar professor Kamilla wordt vastgehouden. Goed bezig!,You found the place where professor kamilla is being held. Good job!
+dialogue/5.1_start_2,Jullie kunnen bijna de professor bevrijden en de wereld redden.,You can almost free the professor and save the world.
+dialogue/5.1_start_3,Maar er is nog een taak die jullie moeten uitvoeren en dat is de code zien te ontrafelen voor het beveiligingsslot op de deur.,But there is still one task you must perform: you have to decipher the code for the security lock on the door.
+dialogue/5.1_start_4,"Als jullie die hebben gevonden, kunnen jullie de deur openen en de professor bevrijden. Succes!","Once you’ve found it, you can open the door and free the professor. Good luck!"

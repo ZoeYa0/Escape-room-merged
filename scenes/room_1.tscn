@@ -188,6 +188,7 @@ default_color = Color(1, 1, 0.701961, 1)
 stream = ExtResource("17_y5mqv")
 
 [node name="Instructions" type="Node2D" parent="."]
+visible = false
 light_mask = 0
 script = ExtResource("17_4oupy")
 

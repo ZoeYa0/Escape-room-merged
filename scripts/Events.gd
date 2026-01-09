@@ -17,10 +17,7 @@ var rooms = {
 }
 #-----------ROOM 1 sun
 var puzzle_solved = false
-#-----------ROOM 2 ph
-var drink = 5 #since animation player is on 5 when scene starts
-var ph = 1
-#-----------ROOM 3 virus
+#-----------ROOM 2 virus
 var virus
 var correct_sequence: Array = ['1','3','4','2']
 var player_sequence: Array = []
@@ -48,34 +45,8 @@ func reset_sequence() -> void:
 	rooms["room3"]["wrong"] +=1
 	
 
-#-----------ROOM 4 computer
-var room4_start_time := 0
-var room4_started := false
-var energy
-var straw_connected = false
-var power_on = false
-var dropable_states = {}
-const REACTION_TABLE = {
-	"Pyreon": {
-		"Calmisol": "Low",
-		"Endryl": "None",
-		"Inertase": "None",
-	},
-	"Calmisol": {
-		"Pyreon": "Low",
-		"Endryl": "None",
-		"Inertase": "High",
-	},
-	"Endryl": {
-		"Pyreon": "None",
-		"Calmisol": "None",
-		"Inertase": "Low",
-	},
-	"Inertase": {
-		"Pyreon": "None",
-		"Calmisol": "High",
-		"Endryl": "Low",
-	}
-}
 #-----------ROOM 5
 var current_stickynote = null
+#---------escape room 2
+var room2_part2 = false
+var room5_part2 = false

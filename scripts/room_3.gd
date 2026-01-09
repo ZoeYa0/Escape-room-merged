@@ -44,7 +44,7 @@ func on_room3_solved():
 	arrow.visible = true
 	DialogueManager.show_dialogue_balloon(room3_solved,'start')
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	Events.rooms["room3"]["time"] = (Time.get_ticks_msec() - start_time) / 1000.0
 
 func _on_microscope_pressed() -> void:

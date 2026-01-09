@@ -1,0 +1,69 @@
+extends Control
+@onready var bg: Sprite2D = $bg
+@onready var bg_2: Sprite2D = $bg2
+@onready var show_hint: Button = $ShowHint
+@onready var showinformatie_51: Button = $showinformatie51
+@onready var antwoord_51: LineEdit = $antwoord51
+@onready var instructions: Panel = $Instructions
+@onready var informatie_51: Sprite2D = $Instructions/informatie51
+@onready var informatie_52: Sprite2D = $Instructions/informatie52
+@onready var hide_instructions: Button = $Instructions/HideInstructions
+@onready var antwoord_52: LineEdit = $antwoord52
+@onready var hints: Node2D = $Hints
+@onready var rightanswer_952192: AudioStreamPlayer = $Audio/Rightanswer952192
+@onready var wronganswer_37702: AudioStreamPlayer = $Audio/Wronganswer37702
+@onready var lasers: AudioStreamPlayer = $Audio/Lasers
+
+var start_time = 0
+func _ready():
+	bg.visible = true
+	bg_2.visible = false
+	antwoord_51.visible = true
+	antwoord_52.visible = false
+	Events.current_room = 5
+	start_time = Time.get_ticks_msec()
+	#FORCING pointing hand
+	for node in get_tree().get_nodes_in_group("Buttons"):
+		node.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+	
+	var dialogue_res = preload('res://dialogue/5.1_start.dialogue')
+	DialogueManager.show_dialogue_balloon(dialogue_res, "start")
+
+	instructions.visible = false
+	
+func _process(_delta):
+	Events.rooms["room5"]["time"] = (Time.get_ticks_msec() - start_time) / 1000.0
+
+
+# --- Codecontrole ---
+var code_1 := ["377459"]
+var code_2 := ["0312"]
+
+func _on_antwoord_51_text_submitted(password: String) -> void:
+	if password not in code_1:
+		$antwoord51.clear()
+		Events.rooms["room5"]["wrong"] += 1
+		wronganswer_37702.play()
+		return
+	else:
+		rightanswer_952192.play()
+		get_tree().change_scene_to_file("res://scenes/room_6.tscn")
+		
+#func _on_antwoord_52_text_submitted(password: String) -> void:
+	#if password not in code_2:
+		#$antwoord52.clear()
+		#Events.rooms["room5"]["wrong"] +=1
+		#wronganswer_37702.play()
+		#return
+		
+
+func _on_showinformatie_51_pressed() -> void:
+	instructions.visible = true
+
+
+func _on_hide_instructions_pressed() -> void:
+	instructions.visible = false
+
+
+func _on_show_hint_pressed() -> void:
+	hints.visible = true

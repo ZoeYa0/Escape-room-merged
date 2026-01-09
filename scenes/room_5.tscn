@@ -1,341 +1,150 @@
-[gd_scene load_steps=15 format=3 uid="uid://dkidjdfh87eir"]
+[gd_scene load_steps=24 format=3 uid="uid://cu365x7u0grxb"]
 
-[ext_resource type="Script" uid="uid://ce4tcp7kl1ond" path="res://scripts/room_5.gd" id="1_coxy2"]
-[ext_resource type="Resource" uid="uid://c8ylp6y6u26aa" path="res://dialogue/5_intro.dialogue" id="2_xnd4n"]
-[ext_resource type="Texture2D" uid="uid://c11htgdm6e5yw" path="res://images/5.png" id="3_4p6mq"]
-[ext_resource type="Script" uid="uid://cioap3ti8b1pc" path="res://scripts/six_answers.gd" id="4_4p6mq"]
-[ext_resource type="Script" uid="uid://gotfqc6elmwe" path="res://scripts/sticky_note.gd" id="4_sn1g8"]
-[ext_resource type="Texture2D" uid="uid://qhp8oqccjc18" path="res://images/Picture1.png" id="7_bkyhs"]
-[ext_resource type="Script" uid="uid://b7bsdfx1btxv2" path="res://scripts/picture_graph.gd" id="8_bkyhs"]
-[ext_resource type="Texture2D" uid="uid://dc307dammkt6k" path="res://images/Picture2.png" id="8_hbosg"]
+[ext_resource type="Script" uid="uid://lkqlsrfw5ees" path="res://scripts/room51.gd" id="1_hbosg"]
+[ext_resource type="Texture2D" uid="uid://bquqgsei7vgig" path="res://images/achtergrond51.png" id="2_hp7uh"]
+[ext_resource type="Texture2D" uid="uid://bwixfdr6ingbd" path="res://images/55.png" id="3_sl3n2"]
+[ext_resource type="Texture2D" uid="uid://c0kq8cuvie6rj" path="res://images/vraag51.png" id="4_wnbuo"]
+[ext_resource type="Texture2D" uid="uid://blep7knj4hbth" path="res://images/vraag52.png" id="5_go7hj"]
+[ext_resource type="AudioStream" uid="uid://b4hhbu0p2y1e2" path="res://Audio/rightanswer-95219 2.mp3" id="6_8w526"]
+[ext_resource type="AudioStream" uid="uid://dbeep1x6e8pca" path="res://Audio/wronganswer-37702.mp3" id="7_onvym"]
+[ext_resource type="AudioStream" uid="uid://c35rwl7wtuxg4" path="res://Audio/lasers.mp3" id="8_0pct4"]
 [ext_resource type="PackedScene" uid="uid://c1kk6wsakirc4" path="res://scenes/hints.tscn" id="9_hbosg"]
-[ext_resource type="AudioStream" uid="uid://bi0y43q3dtdje" path="res://Audio/rightanswer.mp3" id="10_sl3n2"]
-[ext_resource type="AudioStream" uid="uid://ca6tka71k3whg" path="res://Audio/wronganswer.mp3" id="11_wnbuo"]
-[ext_resource type="AudioStream" uid="uid://4i4egk8um7vs" path="res://Audio/book-opening-345808.mp3" id="12_wnbuo"]
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_mxgfl"]
-load_path = "res://.godot/imported/5_stickyh.png-94633c728f03ef8fcd594f6cb7c16786.ctex"
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ughih"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_4p6mq"]
-atlas = SubResource("CompressedTexture2D_mxgfl")
-region = Rect2(-16.1405, 972.457, 753.223, 731.254)
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ughih"]
 
-[node name="Node2D" type="Node2D"]
-script = ExtResource("1_coxy2")
-intro = ExtResource("2_xnd4n")
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7x3v8"]
 
-[node name="4" type="Sprite2D" parent="."]
-position = Vector2(616.572, 335.132)
-scale = Vector2(0.960044, 0.866843)
-texture = ExtResource("3_4p6mq")
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ishgb"]
 
-[node name="Stickynotes" type="Node2D" parent="."]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_v8yog"]
 
-[node name="S1" type="Button" parent="Stickynotes"]
-modulate = Color(1, 1, 1, 0)
-offset_left = 131.0
-offset_top = 47.0
-offset_right = 262.0
-offset_bottom = 178.0
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lwrfx"]
 
-[node name="S2" type="Button" parent="Stickynotes"]
-modulate = Color(1, 1, 1, 0)
-offset_left = 979.0
-offset_top = 106.0
-offset_right = 1110.0
-offset_bottom = 237.0
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_moh3v"]
 
-[node name="S3" type="Button" parent="Stickynotes"]
-modulate = Color(1, 1, 1, 0)
-offset_left = 25.0
-offset_top = 219.0
-offset_right = 156.0
-offset_bottom = 350.0
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_23o8h"]
 
-[node name="S4" type="Button" parent="Stickynotes"]
-modulate = Color(1, 1, 1, 0)
-offset_left = 275.0
-offset_top = 184.0
-offset_right = 363.0
-offset_bottom = 288.0
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c323b"]
 
-[node name="SixAnswers" type="Node2D" parent="."]
-script = ExtResource("4_4p6mq")
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pd3rn"]
 
-[node name="L1" type="LineEdit" parent="SixAnswers"]
-custom_minimum_size = Vector2(1, 0)
-offset_left = 465.0
-offset_top = 230.0
-offset_right = 500.0
-offset_bottom = 261.0
-theme_override_constants/minimum_character_width = 0
-max_length = 1
-emoji_menu_enabled = false
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qlcbn"]
 
-[node name="L2" type="LineEdit" parent="SixAnswers"]
-custom_minimum_size = Vector2(1, 0)
-offset_left = 502.0
-offset_top = 230.0
-offset_right = 537.0
-offset_bottom = 261.0
-theme_override_constants/minimum_character_width = 0
-max_length = 1
-emoji_menu_enabled = false
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lwrfx"]
+bg_color = Color(1, 1, 1, 1)
 
-[node name="L3" type="LineEdit" parent="SixAnswers"]
-custom_minimum_size = Vector2(1, 0)
-offset_left = 539.0
-offset_top = 230.0
-offset_right = 574.0
-offset_bottom = 261.0
-theme_override_constants/minimum_character_width = 0
-max_length = 1
-emoji_menu_enabled = false
+[sub_resource type="Theme" id="Theme_ughih"]
+Panel/styles/panel = SubResource("StyleBoxFlat_lwrfx")
 
-[node name="L4" type="LineEdit" parent="SixAnswers"]
-custom_minimum_size = Vector2(1, 0)
-offset_left = 576.0
-offset_top = 230.0
-offset_right = 611.0
-offset_bottom = 261.0
-theme_override_constants/minimum_character_width = 0
-max_length = 1
-emoji_menu_enabled = false
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hbosg"]
 
-[node name="L5" type="LineEdit" parent="SixAnswers"]
-custom_minimum_size = Vector2(1, 0)
-offset_left = 613.0
-offset_top = 230.0
-offset_right = 648.0
-offset_bottom = 261.0
-theme_override_constants/minimum_character_width = 0
-max_length = 1
-emoji_menu_enabled = false
-
-[node name="L6" type="LineEdit" parent="SixAnswers"]
-custom_minimum_size = Vector2(1, 0)
-offset_left = 650.0
-offset_top = 230.0
-offset_right = 685.0
-offset_bottom = 261.0
-theme_override_constants/minimum_character_width = 0
-max_length = 1
-emoji_menu_enabled = false
-
-[node name="SubmitButton" type="Button" parent="SixAnswers"]
-offset_left = 698.0
-offset_top = 230.0
-offset_right = 761.0
-offset_bottom = 261.0
-text = "Submit"
-
-[node name="1" type="Control" parent="."]
-visible = false
-light_mask = 0
+[node name="Node2D" type="Control"]
 layout_mode = 3
 anchors_preset = 0
-script = ExtResource("4_sn1g8")
+script = ExtResource("1_hbosg")
 
-[node name="5Stickyh" type="Sprite2D" parent="1"]
-position = Vector2(501, 394)
-rotation = 0.117164
-texture = SubResource("AtlasTexture_4p6mq")
+[node name="bg" type="Sprite2D" parent="."]
+position = Vector2(574.12506, 323)
+scale = Vector2(1.2076802, 1.2)
+texture = ExtResource("2_hp7uh")
 
-[node name="Label" type="Label" parent="1"]
-layout_mode = 0
-offset_left = 338.0
-offset_top = 253.0
-offset_right = 775.0
-offset_bottom = 514.0
-theme_override_font_sizes/font_size = 36
-text = "Eerste letter van een woord dat kan beschrijven hoeveelheid stof per volume "
-autowrap_mode = 2
+[node name="bg2" type="Sprite2D" parent="."]
+position = Vector2(536.00006, 369.50003)
+scale = Vector2(0.7315969, 0.6331097)
+texture = ExtResource("3_sl3n2")
 
-[node name="Instructions2" type="Control" parent="."]
+[node name="hint51" type="Sprite2D" parent="."]
 visible = false
-light_mask = 0
-layout_mode = 3
-anchors_preset = 0
-script = ExtResource("4_sn1g8")
+position = Vector2(573, 96.000015)
+scale = Vector2(0.7915254, 0.81609195)
+texture = SubResource("CompressedTexture2D_ughih")
 
-[node name="5Stickyh" type="Sprite2D" parent="Instructions2"]
-modulate = Color(0.92, 0.1104, 0.299306, 1)
-position = Vector2(517, 370)
-rotation = 0.117164
-texture = SubResource("AtlasTexture_4p6mq")
-
-[node name="Label" type="Label" parent="Instructions2"]
+[node name="ShowHint" type="Button" parent="." groups=["Buttons"]]
 layout_mode = 0
-offset_left = 381.0
-offset_top = 210.0
-offset_right = 810.0
-offset_bottom = 472.0
-theme_override_font_sizes/font_size = 33
-text = "Als ik de langste ben van mijn vrienden en wij samen een rechthoekige driehoek vormen, wat is mijn naam?"
-autowrap_mode = 2
+offset_left = 42.0
+offset_top = 181.0
+offset_right = 214.0
+offset_bottom = 262.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ughih")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_7x3v8")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_ishgb")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_v8yog")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_lwrfx")
 
-[node name="Instructions3" type="Control" parent="."]
+[node name="showinformatie51" type="Button" parent="." groups=["Buttons"]]
+layout_mode = 0
+offset_left = 882.0
+offset_top = 180.0
+offset_right = 1106.0
+offset_bottom = 261.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_moh3v")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_23o8h")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_c323b")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_pd3rn")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_qlcbn")
+
+[node name="antwoord51" type="LineEdit" parent="."]
+layout_mode = 0
+offset_left = 376.0
+offset_top = 530.0
+offset_right = 695.0
+offset_bottom = 573.0
+
+[node name="antwoord52" type="LineEdit" parent="."]
 visible = false
-light_mask = 0
-layout_mode = 3
-anchors_preset = 0
-script = ExtResource("4_sn1g8")
-
-[node name="5Stickyh" type="Sprite2D" parent="Instructions3"]
-modulate = Color(0.67451, 0.0117647, 1, 1)
-position = Vector2(566, 340)
-rotation = 0.117164
-scale = Vector2(1.13158, 1.15662)
-texture = SubResource("AtlasTexture_4p6mq")
-
-[node name="Label" type="Label" parent="Instructions3"]
 layout_mode = 0
-offset_left = 370.0
-offset_top = 104.0
-offset_right = 840.0
-offset_bottom = 472.0
-theme_override_font_sizes/font_size = 23
-text = "Instructie: Een verticale asymptoot is een bijzonder en een beetje tragisch verschijnsel: een lijn die de functie steeds nadert, maar nooit kan raken. Bij het vinden van deze lijn gebruik de nummer gelijk zijn aan nul en de teller niet."
-autowrap_mode = 2
+offset_left = 363.0
+offset_top = 498.0
+offset_right = 722.0
+offset_bottom = 547.0
 
-[node name="Label2" type="RichTextLabel" parent="Instructions3"]
-layout_mode = 0
-offset_left = 426.0
-offset_top = 338.0
-offset_right = 859.0
-offset_bottom = 533.0
-theme_override_font_sizes/normal_font_size = 20
-bbcode_enabled = true
-text = "Wat is de verticale asymptoot van f(x)= (4x²−1)/(x²−x−6)? 
-
-PS: Ik heb een klein hondje thuis; een grote hond vind ik te gevaarlijk. "
-autowrap_mode = 2
-
-[node name="Instructions4" type="Control" parent="."]
+[node name="Instructions" type="Panel" parent="."]
 visible = false
-light_mask = 0
-layout_mode = 3
-anchors_preset = 0
-script = ExtResource("4_sn1g8")
-
-[node name="5Stickyh2" type="Sprite2D" parent="Instructions4"]
-modulate = Color(0.800479, 0.292714, 0.239659, 1)
-position = Vector2(371, 367)
-rotation = -0.257089
-scale = Vector2(0.962952, 0.974086)
-texture = SubResource("AtlasTexture_4p6mq")
-flip_h = true
-
-[node name="5Stickyh" type="Sprite2D" parent="Instructions4"]
-modulate = Color(0.96, 0.8888, 0.1056, 1)
-position = Vector2(748, 337)
-rotation = 0.117164
-scale = Vector2(1.10234, 1.10234)
-texture = SubResource("AtlasTexture_4p6mq")
-
-[node name="Label2" type="RichTextLabel" parent="Instructions4"]
 layout_mode = 0
-offset_left = 569.0
-offset_top = 134.0
-offset_right = 1029.0
-offset_bottom = 555.0
-theme_override_font_sizes/normal_font_size = 23
-bbcode_enabled = true
-text = "Als je twee stoffen met elkaar mengt, duurt het even voordat ze met elkaar reageren. Hoeveel seconden duurt de reactie tussen magnesium en zoutzuur om 3.3 mg waterstof te vormen als de reactie onder [b]zeer hoge temperatuur[/b] plaatsvindt?"
-autowrap_mode = 2
+offset_left = 55.0
+offset_top = 16.0
+offset_right = 1105.0
+offset_bottom = 628.0
+size_flags_vertical = 4
+theme = SubResource("Theme_ughih")
 
-[node name="Picture1" type="Sprite2D" parent="Instructions4"]
-position = Vector2(872.737, 438.625)
-scale = Vector2(0.770197, 0.747449)
-texture = ExtResource("7_bkyhs")
+[node name="informatie51" type="Sprite2D" parent="Instructions"]
+position = Vector2(521.25, 304.75)
+scale = Vector2(1.1961498, 1.1876155)
+texture = ExtResource("4_wnbuo")
 
-[node name="Label" type="Label" parent="Instructions4"]
-layout_mode = 0
-offset_left = 136.0
-offset_top = 138.0
-offset_right = 489.0
-offset_bottom = 343.0
-text = "Donkerpaarse lijn is een hond
-Paarse is een pinguin
-Groene is een cameel 
-Oranje is een beer
-Molaire gasvolume Vm =24,465 L/mol
-
-Gebruikt de grafiek als hulpmiddel. klik te  vergroten. voer cijfers van antwoord apart in "
-autowrap_mode = 2
-
-[node name="PictureGraph" type="Button" parent="Instructions4"]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = 106.0
-offset_top = 370.0
-offset_right = 2346.0
-offset_bottom = 1501.0
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.157669, 0.157669)
-icon = ExtResource("8_hbosg")
-script = ExtResource("8_bkyhs")
-
-[node name="PictureGraph2" type="Button" parent="Instructions4"]
+[node name="informatie52" type="Sprite2D" parent="Instructions"]
 visible = false
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = 18.0
-offset_top = 40.0
-offset_right = 2258.0
-offset_bottom = 1171.0
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.523096, 0.523096)
-icon = ExtResource("8_hbosg")
+position = Vector2(523, 306.00003)
+scale = Vector2(1.20251, 1.19593)
+texture = ExtResource("5_go7hj")
 
-[node name="Label" type="Label" parent="Instructions4/PictureGraph2"]
+[node name="HideInstructions" type="Button" parent="Instructions" groups=["Buttons"]]
 layout_mode = 0
-offset_left = 78.3795
-offset_top = 214.11
-offset_right = 146.379
-offset_bottom = 259.11
-rotation = -1.5708
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 32
-text = "(mL)"
+offset_left = 1000.0
+offset_top = 1.0
+offset_right = 1080.0
+offset_bottom = 76.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_hbosg")
+
+[node name="Audio" type="Node2D" parent="."]
+position = Vector2(55, 16)
+
+[node name="Rightanswer952192" type="AudioStreamPlayer" parent="Audio"]
+stream = ExtResource("6_8w526")
+
+[node name="Wronganswer37702" type="AudioStreamPlayer" parent="Audio"]
+stream = ExtResource("7_onvym")
+
+[node name="Lasers" type="AudioStreamPlayer" parent="Audio"]
+stream = ExtResource("8_0pct4")
 
 [node name="Hints" parent="." instance=ExtResource("9_hbosg")]
 
-[node name="ShowHint" type="Button" parent="." groups=["Buttons"]]
-offset_left = 1026.0
-offset_top = 16.0
-offset_right = 1135.0
-offset_bottom = 75.0
-text = "Hints"
-
-[node name="Rightanswer" type="AudioStreamPlayer" parent="."]
-stream = ExtResource("10_sl3n2")
-bus = &"SFX"
-
-[node name="Wronganswer" type="AudioStreamPlayer" parent="."]
-stream = ExtResource("11_wnbuo")
-bus = &"SFX"
-
-[node name="Book-opening-345808" type="AudioStreamPlayer" parent="."]
-stream = ExtResource("12_wnbuo")
-volume_db = 16.864
-bus = &"SFX"
-
-[connection signal="pressed" from="Stickynotes/S1" to="1" method="_on_s_1_pressed"]
-[connection signal="pressed" from="Stickynotes/S2" to="Instructions2" method="_on_s_2_pressed"]
-[connection signal="pressed" from="Stickynotes/S3" to="Instructions3" method="_on_s_3_pressed"]
-[connection signal="pressed" from="Stickynotes/S4" to="Instructions4" method="_on_s_4_pressed"]
-[connection signal="pressed" from="SixAnswers/SubmitButton" to="SixAnswers" method="_on_submit_button_pressed"]
-[connection signal="pressed" from="Instructions4/PictureGraph" to="Instructions4/PictureGraph" method="_on_pressed"]
-[connection signal="pressed" from="Instructions4/PictureGraph2" to="Instructions4/PictureGraph" method="_on_picture_graph_2_pressed"]
-[connection signal="pressed" from="ShowHint" to="Hints" method="_on_show_hint_pressed"]
+[connection signal="pressed" from="ShowHint" to="." method="_on_show_hint_pressed"]
+[connection signal="pressed" from="showinformatie51" to="." method="_on_showinformatie_51_pressed"]
+[connection signal="text_submitted" from="antwoord51" to="." method="_on_antwoord_51_text_submitted"]
+[connection signal="text_submitted" from="antwoord52" to="." method="_on_antwoord_52_text_submitted"]
+[connection signal="pressed" from="Instructions/HideInstructions" to="." method="_on_hide_instructions_pressed"]

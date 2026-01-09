@@ -4,6 +4,7 @@ extends Node2D
 @onready var title: Label = $Title
 @onready var your_scores: Label = $YourScores
 @onready var backup: Label = $Backup
+@onready var video_stream_player: VideoStreamPlayer = $VideoStreamPlayer
 
 
 var total_time := 0
@@ -43,6 +44,8 @@ func _ready() -> void:
 	total.text = tr("UI_TOT_SCORE") % [
 	total_time, total_wrong, total_hints
 	]
+	await get_tree().create_timer(24).timeout
+	video_stream_player.visible = false
 
 @export var hue: float = 0.0
 
@@ -60,5 +63,5 @@ func _process(delta: float) -> void:
 	backup.text = str(Events.rooms.values() if Events.rooms != null else [])
 
 
-func _on_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://scenes/room_6.tscn")
+func _on_skip_pressed() -> void:
+	video_stream_player.visible = false
