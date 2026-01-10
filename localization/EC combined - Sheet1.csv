@@ -2,24 +2,24 @@ key,nl,en
 HINTS_1.1,"G=6,674e-11 \n m aarde = 5,972e34 kg","G=6,674e-11 \n m earth = 5,972e34 kg"
 HINTS_1.2,"M = 1,9884e30 kg","M = 1,9884e30 kg"
 HINTS_1.3,Antwoord is zon,Answer is sun
-HINTS_2.1,"Aha, toch te ingewikkeld? Jullie moeten eerst het volume van de lucht berekenen die op de sensor drukt (h × b × l), voor het geval jullie de formule even kwijt waren. Vervolgens gebruiken jullie de dichtheid en het gevonden volume om de massa van de lucht te bepalen. Als laatste vullen jullie die massa in de functieformule in om de y-waarde te vinden — dat is de spanning. ","Ah, still too complicated? You first need to calculate the volume of the air pressing on the sensor (h × w × l), in case you forgot the formula. Then you use the density and the calculated volume to determine the mass of the air. Finally, you substitute that mass into the function formula to find the y-value — that is the voltage."
-HINTS_2.2,2.4V,2.4V
-HINTS_2.3,"De vier draadjes moeten de drukshakelaar, En-poort, comparator en zoemer verbinden. Hoe? Zoek maar zelf uit. ","The four wires must connect the pressure switch, AND gate, comparator, and buzzer. How? Figure it out yourselves."
-HINTS_2.4,uitwerking:,solution:
-HINTS_3.1,=betekent neuraliseren. - betekent niet en +- betekent gedeeltelijk. Controleer ook het raam.,means neuralize. - means not and +- means partially. Also check the window.
-HINTS_3.2,welke antivirus neutraliseert maar 1 virus? ZPHN staat voor de orde van de virussen.,which antivirus only neutralizes 1 virus? ZPHN stands for the order of the viruses.
-HINTS_3.3,Antwoord is Helix A (bruin),Answer is Helix A (brown)
-HINTS_4.1,remember de eerste letter/cijfer is geldig. bij 4 moet je dat opsplitsen.,"Remember, the first letter/number is valid. If you have 4, you'll need to split it up."
-HINTS_4.2,concentratie = c,concentration = c
-HINTS_4.3,hypotenuse = h,hypotenuse = h
-HINTS_4.4,antwoord is 3 of -2,answer is 3 or -2
-HINTS_4.5,"Moeilijk? De dieren staan namelijk voor temperatuur. Als jullie de opdracht goed lezen, wordt het duidelijk waarom we het hier over temperatuur hebben. Denk er eerst aan dat je de gegevens voor waterstof naar een andere eenheid moet omzetten.","Difficult? The animals represent temperature. If you read the assignment carefully, it will become clear why we're talking about temperature here. First, remember that you need to convert the data for hydrogen to another unit."
+HINTS_2.1,=betekent neuraliseren. - betekent niet en +- betekent gedeeltelijk. Controleer ook het raam.,means neuralize. - means not and +- means partially. Also check the window.
+HINTS_2.2,welke antivirus neutraliseert maar 1 virus? ZPHN staat voor de orde van de virussen.,which antivirus only neutralizes 1 virus? ZPHN stands for the order of the viruses.
+HINTS_2.3,Antwoord is Helix A (bruin) Lichten volgorde 1342,Answer is Helix A (brown). Click the lights in the order of 1342
+HINTS_3.0,remember de eerste letter/cijfer is geldig. bij 4 moet je dat opsplitsen.,"Remember, the first letter/number is valid. If you have 4, you'll need to split it up."
+HINTS_3.1,concentratie = c,concentration = c
+HINTS_3.2,hypotenuse = h,hypotenuse = h
+HINTS_3.3,antwoord is 3 of -2,answer is 3 or -2
+HINTS_3.4,"Moeilijk? De dieren staan namelijk voor temperatuur. Als jullie de opdracht goed lezen, wordt het duidelijk waarom we het hier over temperatuur hebben. Denk er eerst aan dat je de gegevens voor waterstof naar een andere eenheid moet omzetten.","Difficult? The animals represent temperature. If you read the assignment carefully, it will become clear why we're talking about temperature here. First, remember that you need to convert the data for hydrogen to another unit."
+HINTS_4.1,"Aha, toch te ingewikkeld? Jullie moeten eerst het volume van de lucht berekenen die op de sensor drukt (h × b × l), voor het geval jullie de formule even kwijt waren. Vervolgens gebruiken jullie de dichtheid en het gevonden volume om de massa van de lucht te bepalen. Als laatste vullen jullie die massa in de functieformule in om de y-waarde te vinden — dat is de spanning. ","Ah, still too complicated? You first need to calculate the volume of the air pressing on the sensor (h × w × l), in case you forgot the formula. Then you use the density and the calculated volume to determine the mass of the air. Finally, you substitute that mass into the function formula to find the y-value — that is the voltage."
+HINTS_4.2,2.4V,2.4V
+HINTS_4.3,"De vier draadjes moeten de drukshakelaar, En-poort, comparator en zoemer verbinden. Hoe? Zoek maar zelf uit. ","The four wires must connect the pressure switch, AND gate, comparator, and buzzer. How? Figure it out yourselves."
+HINTS_4.4,uitwerking:,solution:
 HINTS_5.1,Je moet goed kijken naar de temperaturen en de eigenschappen van de genoemde eiwitten.,You need to carefully look at the temperatures and the properties of the mentioned proteins.
 HINTS_5.2,"Antwoord van een actief eiwit: B, want wordt beschermd bij extreme hitte en bij vriespunten. Dus eerste deel code is 37.","Answer for an active protein: B, because it is protected at extreme heat and at freezing points. So the first part of the code is 37."
 HINTS_5.3,377459,377459
-HINTS_5.4,Veel stress is een belangrijk detail. Ook hier moet je goed kijken naar de gekregen informatie over de chemische en biologische analyse en dit dan goed zien te koppelen aan de juiste vingerafdrukken.,"A lot of stress is an important detail. Here too, you must carefully examine the given information from the chemical and biological analysis and correctly link it to the right fingerprints."
-HINTS_5.5,Afdruk C bevat veel stresszweet,Fingerprint C contains a lot of stress sweat
-HINTS_5.6,index is dus 03 en soms extra detail 12 dus de code is 0312,"So the index is 03 and sometimes an extra detail 12, so the code is 0312"
+,Veel stress is een belangrijk detail. Ook hier moet je goed kijken naar de gekregen informatie over de chemische en biologische analyse en dit dan goed zien te koppelen aan de juiste vingerafdrukken.,"A lot of stress is an important detail. Here too, you must carefully examine the given information from the chemical and biological analysis and correctly link it to the right fingerprints."
+,Afdruk C bevat veel stresszweet,Fingerprint C contains a lot of stress sweat
+,index is dus 03 en soms extra detail 12 dus de code is 0312,"So the index is 03 and sometimes an extra detail 12, so the code is 0312"
 INSTRUCTION_1,"Dit raadsel gaat over een kracht in de ruimte tussen verschillende hemellichamen. Kunnen jullie bepalen over welk hemellichaam het gaat?\n\nFgrav = 3,52 * 10^22 N\nG = constante(zelf opzoeken)\nMaarde = (zelf opzoeken)\nr = 1,496 * 10^11\nm = onbekende\n\nHulpmiddelen:\nBinas tabel 31 + 32C + 7A",This riddle is about a force in space between different celestial bodies. Can you determine which celestial body it is?\n\nFgrav = 3.52 * 10^22 N\nG = constant(look it up yourself)\nMaarde = (look it up yourself)\nr = 1.496 * 10^11\nm = unknown
 INSTRUCTION_2,De professor drinkt geen dranken met een pH-waarde lager dan 7 vanwege haar zwakke tand. Kunt u achterhalen welke drank ze dronk voordat ze verdween?,The professor doesn't drink anything with a ph below 7 because of her weak tooth. Can you determine which drink she was drinking before she disappeared?
 INSTRUCTION_3.0,Ontdek welk antivirus de professor aan het ontwikkelen was om de deur te openen!,figure out the antivirus the professor was making to unlock the door!
@@ -60,7 +60,9 @@ dialogue/4.2,Jullie weten dat professor Kamilla Anderson ook binnen in dit gebou
 dialogue/4.3,De gasten van De Bloedtak liggen nu nog te slapen in hun kamer...,The guys from the Blood Branch are still sleeping in their room...
 dialogue/4.4,Maar niemand weet hoe lang het slaapmiddel blijft werken. Dus jullie moeten meteen een alarm in elkaar zetten zodat we het merken als iemand begint te bewegen.,But nobody knows how long the sedative will keep working. So you must immediately set up an alarm so we notice when someone starts moving.
 dialogue/4.5,Schiet op - voordat ze wakker worden.,Hurry — before they wake up.
+dialogue/4_no_power,Er is geen stroom.,There is no power.
 dialogue/5.1_start_1,Je hebt de plek gevonden waar professor Kamilla wordt vastgehouden. Goed bezig!,You found the place where professor kamilla is being held. Good job!
 dialogue/5.1_start_2,Jullie kunnen bijna de professor bevrijden en de wereld redden.,You can almost free the professor and save the world.
 dialogue/5.1_start_3,Maar er is nog een taak die jullie moeten uitvoeren en dat is de code zien te ontrafelen voor het beveiligingsslot op de deur.,But there is still one task you must perform: you have to decipher the code for the security lock on the door.
 dialogue/5.1_start_4,"Als jullie die hebben gevonden, kunnen jullie de deur openen en de professor bevrijden. Succes!","Once you’ve found it, you can open the door and free the professor. Good luck!"
+dialogue/4_ending_1,Geweldig! Nu kunnen we Kamilla gaan opzoeken.,Great! Now we can go find Kamilla.

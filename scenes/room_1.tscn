@@ -125,40 +125,7 @@ offset_bottom = 430.0
 action_mode = 0
 
 [node name="Arrow" parent="." groups=["Buttons"] instance=ExtResource("14_y5mqv")]
-
-[node name="Hints" type="Node2D" parent="."]
 visible = false
-script = ExtResource("13_sl6s1")
-
-[node name="ColorRect" type="ColorRect" parent="Hints"]
-light_mask = 0
-offset_left = 59.0
-offset_top = 85.0
-offset_right = 1099.0
-offset_bottom = 271.0
-color = Color(0.584314, 0.584314, 0.584314, 0.929412)
-
-[node name="CloseButton" type="Button" parent="Hints"]
-offset_left = 972.0
-offset_top = 95.0
-offset_right = 1082.0
-offset_bottom = 161.0
-text = "X"
-
-[node name="ActualHint" type="Label" parent="Hints"]
-offset_left = 171.0
-offset_top = 167.0
-offset_right = 1012.0
-offset_bottom = 258.0
-text = "Jullie moeten de kracht van de zon gebruiken om licht te creëren in de ruimte. De stralen van de zon moeten op het plafond terechtkomen."
-autowrap_mode = 1
-
-[node name="Hitn" type="Label" parent="Hints"]
-offset_left = 546.0
-offset_top = 100.0
-offset_right = 586.0
-offset_bottom = 123.0
-text = "Hint"
 
 [node name="Crank" type="Button" parent="." groups=["Buttons"]]
 offset_left = 1005.0
@@ -266,10 +233,44 @@ stream = ExtResource("20_2ubtq")
 [node name="Wronganswer" type="AudioStreamPlayer" parent="Audio"]
 stream = ExtResource("21_sl6s1")
 
+[node name="Hints" type="Node2D" parent="."]
+visible = false
+script = ExtResource("13_sl6s1")
+
+[node name="ColorRect" type="ColorRect" parent="Hints"]
+light_mask = 0
+offset_left = 59.0
+offset_top = 85.0
+offset_right = 1099.0
+offset_bottom = 271.0
+color = Color(0.584314, 0.584314, 0.584314, 0.929412)
+
+[node name="CloseButton" type="Button" parent="Hints"]
+offset_left = 972.0
+offset_top = 95.0
+offset_right = 1082.0
+offset_bottom = 161.0
+text = "X"
+
+[node name="ActualHint" type="Label" parent="Hints"]
+offset_left = 171.0
+offset_top = 167.0
+offset_right = 1012.0
+offset_bottom = 258.0
+text = "Jullie moeten de kracht van de zon gebruiken om licht te creëren in de ruimte. De stralen van de zon moeten op het plafond terechtkomen."
+autowrap_mode = 1
+
+[node name="Hitn" type="Label" parent="Hints"]
+offset_left = 546.0
+offset_top = 100.0
+offset_right = 586.0
+offset_bottom = 123.0
+text = "Hint"
+
 [connection signal="pressed" from="ShowInstructions" to="Instructions" method="_on_show_instructions_pressed"]
 [connection signal="pressed" from="ShowHint" to="Hints" method="_on_show_hint_pressed"]
 [connection signal="pressed" from="Curtain" to="." method="_on_curtain_pressed"]
-[connection signal="pressed" from="Hints/CloseButton" to="Hints" method="_on_close_button_pressed"]
 [connection signal="pressed" from="Crank" to="." method="_on_crank_pressed"]
 [connection signal="pressed" from="Instructions/CloseButton" to="Instructions" method="_on_close_button_pressed"]
 [connection signal="pressed" from="Instructions/SubmitButton" to="Instructions" method="_on_submit_button_pressed"]
+[connection signal="pressed" from="Hints/CloseButton" to="Hints" method="_on_close_button_pressed"]

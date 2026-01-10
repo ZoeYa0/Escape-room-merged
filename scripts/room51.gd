@@ -47,7 +47,7 @@ func _on_antwoord_51_text_submitted(password: String) -> void:
 		return
 	else:
 		rightanswer_952192.play()
-		get_tree().change_scene_to_file("res://scenes/room_6.tscn")
+		get_tree().change_scene_to_file("res://scenes/room_7.tscn")
 		
 #func _on_antwoord_52_text_submitted(password: String) -> void:
 	#if password not in code_2:
@@ -63,7 +63,3 @@ func _on_showinformatie_51_pressed() -> void:
 
 func _on_hide_instructions_pressed() -> void:
 	instructions.visible = false
-
-
-func _on_show_hint_pressed() -> void:
-	hints.visible = true

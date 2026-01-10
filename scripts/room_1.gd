@@ -47,7 +47,7 @@ func _ready() -> void:
 		
 	Events.current_room = 1
 	start_time = Time.get_ticks_msec()
-	
+	TranslationServer.set_locale("nl")
 	
 	rays.room_lit.connect(on_room_lit)
 	DialogueManager.show_dialogue_balloon(intro, "start")
@@ -63,7 +63,7 @@ func on_show_crank():
 	crank.visible = true
 	show_instructions.visible = false
 	
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	Events.rooms["room1"]["time"] = (Time.get_ticks_msec() - start_time) / 1000.0
 	
 

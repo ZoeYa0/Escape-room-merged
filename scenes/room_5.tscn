@@ -142,8 +142,9 @@ stream = ExtResource("7_onvym")
 stream = ExtResource("8_0pct4")
 
 [node name="Hints" parent="." instance=ExtResource("9_hbosg")]
+visible = false
 
-[connection signal="pressed" from="ShowHint" to="." method="_on_show_hint_pressed"]
+[connection signal="pressed" from="ShowHint" to="Hints" method="_on_show_hint_pressed"]
 [connection signal="pressed" from="showinformatie51" to="." method="_on_showinformatie_51_pressed"]
 [connection signal="text_submitted" from="antwoord51" to="." method="_on_antwoord_51_text_submitted"]
 [connection signal="text_submitted" from="antwoord52" to="." method="_on_antwoord_52_text_submitted"]

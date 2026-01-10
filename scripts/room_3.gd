@@ -33,7 +33,7 @@ var start_time = 0
 func _ready() -> void:
 	instructions_2.visible = false
 
-	Events.current_room = 3
+	Events.current_room = 2
 	answerpad.room3_solved.connect(on_room3_solved)
 	#FORCING pointing hand
 	for node in get_tree().get_nodes_in_group("Buttons"):
@@ -45,7 +45,7 @@ func on_room3_solved():
 	DialogueManager.show_dialogue_balloon(room3_solved,'start')
 
 func _process(_delta: float) -> void:
-	Events.rooms["room3"]["time"] = (Time.get_ticks_msec() - start_time) / 1000.0
+	Events.rooms["room2"]["time"] = (Time.get_ticks_msec() - start_time) / 1000.0
 
 func _on_microscope_pressed() -> void:
 	DialogueManager.show_dialogue_balloon(microscope,"start")

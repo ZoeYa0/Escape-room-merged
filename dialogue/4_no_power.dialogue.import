@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://blu1jse2cn6ij"
+path="res://.godot/imported/4_no_power.dialogue-d16c7b715d07f41a5ae16f386cc28e8b.tres"
+
+[deps]
+
+source_file="res://dialogue/4_no_power.dialogue"
+dest_files=["res://.godot/imported/4_no_power.dialogue-d16c7b715d07f41a5ae16f386cc28e8b.tres"]
+
+[params]
+
+defaults=true

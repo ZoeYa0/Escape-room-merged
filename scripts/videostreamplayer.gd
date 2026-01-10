@@ -50,3 +50,8 @@ func _start_fallback(seconds: float):
 
 func _go_to_next_scene():
 	get_tree().change_scene_to_file("res://scenes/room_4.tscn")
+	AudioServer.set_bus_mute(1, false)
+
+func _on_skip_pressed() -> void:
+	get_tree().change_scene_to_file("res://scenes/room_4.tscn")
+	AudioServer.set_bus_mute(1, false)

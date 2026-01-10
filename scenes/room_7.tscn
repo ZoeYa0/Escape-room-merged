@@ -131,6 +131,7 @@ expand = true
 bus = &"Video"
 
 [node name="Skip" type="Button" parent="."]
+visible = false
 offset_left = 1033.0
 offset_top = 572.0
 offset_right = 1133.0

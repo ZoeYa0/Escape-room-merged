@@ -22,29 +22,29 @@ extends Control
 @onready var wronganswer_37702: AudioStreamPlayer = $Audio/Wronganswer37702
 @onready var system_desc: Label = $System/ColorRect/SystemDesc
 @onready var spanning_opdracht: Panel = $SpanningOpdracht
+@onready var hints: Node2D = $Hints
 
 var start_time = 0
 var power_on = false
-var dialogue_res = preload('res://dialogue/2_start.dialogue')
 @export var ending: DialogueResource
 @export var no_power: DialogueResource
-
+@export var start: DialogueResource
 
 func _ready():
 	show_alarm.visible = false
 	instruction_alarm.visible = false
 	system.visible = false
-	Events.current_room = 2
+	Events.current_room = 4
 	start_time = Time.get_ticks_msec()
 	#FORCING pointing hand
 	for node in get_tree().get_nodes_in_group("Buttons"):
 		node.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 
-	DialogueManager.show_dialogue_balloon(dialogue_res, "start")
+	DialogueManager.show_dialogue_balloon(start, "start")
 	puzzle_controller.puzzle_solved.connect(on_puzzle_solved)
 	
 func _process(_delta):
-	Events.rooms["room2"]["time"] = (Time.get_ticks_msec() - start_time) / 1000.0
+	Events.rooms["room4"]["time"] = (Time.get_ticks_msec() - start_time) / 1000.0
 
 
 var codes := ["2.4", "2,4"]
@@ -52,7 +52,6 @@ var codes := ["2.4", "2,4"]
 
 func _on_show_opdracht_pressed() -> void:
 	spanning_opdracht.visible = true
-	$SpanningOpdracht/InnerBox/Description.text = tr("INSTRUCTION_2.1")
 	
 func _on_hide_opdracht_pressed() -> void:
 	spanning_opdracht.visible = false
@@ -61,7 +60,7 @@ func _on_answer_field_text_submitted(new_text: String) -> void:
 	#this is for first part!!!
 	if new_text not in codes:
 		answer_field.clear()
-		Events.rooms["room2"]["wrong"] += 1
+		Events.rooms["room4"]["wrong"] += 1
 		wronganswer_37702.play()
 		return
 	else:
@@ -77,7 +76,6 @@ func _on_answer_field_text_submitted(new_text: String) -> void:
 func _on_alarm_pressed() -> void:
 	if power_on:
 		system.visible = true
-		system_desc.text = tr("INSTRUCTION_2.3")
 	else:
 		DialogueManager.show_dialogue_balloon(no_power,'start')
 
@@ -99,12 +97,3 @@ func _on_hide_alarm_pressed() -> void:
 
 func _on_show_alarm_pressed() -> void:
 	instruction_alarm.visible = true
-	$InstructionAlarm/InnerBox/Description.text = tr("INSTRUCTION_2.2")
-
-
-func _on_arrow_pressed() -> void:
-	get_tree().change_scene_to_file("res://scenes/room3.tscn")
-
-
-func _on_show_hint_pressed() -> void:
-	hint.visible = true

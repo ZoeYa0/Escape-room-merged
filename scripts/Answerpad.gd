@@ -29,7 +29,7 @@ func _ready():
 	
 func on_reset_lights():
 	wronganswer.play()
-	Events.rooms["room3"]["wrong"]+=1
+	Events.rooms["room2"]["wrong"]+=1
 	red.modulate = Color.TRANSPARENT
 	blue.modulate = Color.TRANSPARENT
 	yellow.modulate = Color.TRANSPARENT
@@ -91,5 +91,5 @@ func _on_submit_pressed() -> void:
 			rightanswer.play()
 	else:
 		wronganswer.play()
-		Events.rooms["room3"]["wrong"]+=1
+		Events.rooms["room2"]["wrong"]+=1
 			

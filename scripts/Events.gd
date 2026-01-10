@@ -2,8 +2,7 @@ extends Node
 
 signal room_lit
 signal show_crank
-signal generator_powered
-signal tube_clicked
+
 
 var current_room := 1
 var language

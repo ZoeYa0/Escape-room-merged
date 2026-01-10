@@ -6,10 +6,10 @@ extends Node2D
 var start_time = 0
 func _ready() -> void:
 	#FORCING pointing hand
-	Events.current_room = 5
+	Events.current_room = 3
 	for node in get_tree().get_nodes_in_group("Buttons"):
 		node.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 	start_time = Time.get_ticks_msec()
 
 func _process(delta: float) -> void:
-	Events.rooms["room5"]["time"] = (Time.get_ticks_msec() - start_time) / 1000.0
+	Events.rooms["room3"]["time"] = (Time.get_ticks_msec() - start_time) / 1000.0

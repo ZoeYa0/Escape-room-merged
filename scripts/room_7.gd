@@ -12,6 +12,7 @@ var total_wrong := 0
 var total_hints := 0
 
 func _ready() -> void:
+	TranslationServer.set_locale("nl")
 	print("UI _ready")
 	await get_tree().process_frame
 	print("After 1 frame")

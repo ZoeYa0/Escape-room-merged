@@ -1,12 +1,13 @@
-[gd_scene load_steps=2 format=3 uid="uid://c1kk6wsakirc4"]
+[gd_scene load_steps=3 format=3 uid="uid://c1kk6wsakirc4"]
 
 [ext_resource type="Script" uid="uid://b6n6b8i3mblge" path="res://scripts/hints.gd" id="1_wixqs"]
+[ext_resource type="Texture2D" uid="uid://c6q45dt8u7rht" path="res://images/system_answer.png" id="2_gw031"]
 
 [node name="Hints" type="Node2D"]
-visible = false
 script = ExtResource("1_wixqs")
 
 [node name="ColorRect" type="ColorRect" parent="."]
+modulate = Color(0.9815763, 0.9815763, 0.9815763, 1)
 light_mask = 0
 offset_left = 59.0
 offset_top = 85.0
@@ -24,8 +25,9 @@ text = "X"
 [node name="ActualHint" type="Label" parent="."]
 offset_left = 171.0
 offset_top = 167.0
-offset_right = 1012.0
+offset_right = 985.0
 offset_bottom = 258.0
+text = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 autowrap_mode = 1
 
 [node name="Hitn" type="Label" parent="."]
@@ -34,5 +36,10 @@ offset_top = 109.0
 offset_right = 586.0
 offset_bottom = 132.0
 text = "Hint"
+
+[node name="SystemAnswer" type="Sprite2D" parent="."]
+position = Vector2(567, 343)
+scale = Vector2(0.80760497, 0.6988304)
+texture = ExtResource("2_gw031")
 
 [connection signal="pressed" from="CloseButton" to="." method="_on_close_button_pressed"]
